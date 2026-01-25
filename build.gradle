@@ -23,7 +23,7 @@ repositories {
 sourceSets {
     main {
         java {
-            srcDirs = ['src/creationalPattern/factory/after']
+            srcDirs = ['src/behavioralPattern/chainOfResponsibility/after']
         }
     }
 }
